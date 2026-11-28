@@ -1,0 +1,41 @@
+# GVLiD Midterm - cấu hình thí nghiệm (mọi siêu tham số nằm ở đây)
+
+split_csv: splits/split_gvlid_clean.csv   # split IID cố định (seed chia = 42), tạo bởi src/prepare_split.py
+seeds: [42, 43, 44]                       # seed huấn luyện; split giữ nguyên, chỉ đổi khởi tạo / thứ tự batch
+image_cache_size: 256                     # ảnh 1080x1080 được resize 1 lần về 256x256 và giữ trong RAM
+input_size: 224                           # theo yêu cầu đề
+batch_size: 32
+num_workers: 2
+epochs: 20
+early_stopping_patience: 6                # dừng nếu macro-F1 trên val không tăng sau N epoch
+class_weighted_loss: true                 # trọng số lớp = N / (K * n_c), tính trên train
+label_smoothing: 0.0
+amp: true                                 # mixed precision trên GPU
+
+# Mô hình: timm_id là checkpoint pretrained ImageNet chính xác được dùng (ghi lại cho reproducibility)
+models:
+  simple_cnn:
+    timm_id: null
+    pretrained: false
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    epochs: 40
+    early_stopping_patience: 10
+  resnet18:
+    timm_id: resnet18.tv_in1k             # trọng số gốc torchvision (He et al., 2016)
+    pretrained: true
+    lr: 3.0e-4
+    weight_decay: 1.0e-4
+  mobilenetv3_small:
+    timm_id: mobilenetv3_small_100.lamb_in1k
+    pretrained: true
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+  convnext_tiny:                          # mô hình hiện đại; đổi sang deit_tiny_patch16_224.fb_in1k nếu muốn ViT
+    timm_id: convnext_tiny.fb_in1k
+    pretrained: true
+    lr: 1.0e-4
+    weight_decay: 0.05
+
+gradcam_model: resnet18
+latency_runs: 100

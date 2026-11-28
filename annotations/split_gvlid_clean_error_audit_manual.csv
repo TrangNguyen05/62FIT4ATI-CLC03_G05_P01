@@ -1,0 +1,7 @@
+﻿rank,true_label,pred_labels,co_tay_nguoi,nen_chu_dao,nhan_co_the_sai,ghi_chu
+1,leaf_blight,black_rot,có,"đất khô, cành",không rõ,"Lá đơn cầm tay, nhiều đốm nâu nhỏ giống Black rot"
+2,black_rot,leaf_blight,có,đất khô,không rõ,"Lá đơn cầm tay, lá nhăn có đốm nâu nhỏ giống leaf blight"
+3,black_rot,leaf_blight,có,"đất, thân cây",không rõ,"Lá đơn cầm tay, đốm nâu nhỏ và hoại tử ở mép lá"
+4,esca,healthy,không,tán lá,không rõ,"Cận cảnh lá có đốm vàng và vết nâu nhỏ, không có vằn esca điển hình"
+5,healthy,esca,không,"tán lá, thân cây",không rõ,"Tán lá xanh, cuống đỏ; mô hình có thể phản ứng với màu đỏ của cuống"
+6,esca,healthy,không,"tán lá dày, trời",có thể,Không thấy triệu chứng esca rõ trong ảnh

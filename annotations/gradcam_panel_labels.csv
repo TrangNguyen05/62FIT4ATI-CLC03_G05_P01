@@ -1,0 +1,13 @@
+sample_id,true_label,gradcam_pred,pred_label_in_predictions_csv
+healthy/healthy002.jpg,healthy,healthy,healthy
+healthy/healthy005.jpg,healthy,healthy,healthy
+healthy/healthy090.jpg,healthy,black_rot,black_rot
+Black rot/black rot009.jpg,black_rot,black_rot,black_rot
+Black rot/black rot013.jpg,black_rot,black_rot,black_rot
+Black rot/black rot745.jpg,black_rot,leaf_blight,leaf_blight
+esca/esca006.jpg,esca,esca,esca
+esca/esca052.jpg,esca,esca,esca
+esca/esca030.jpg,esca,healthy,healthy
+leaf blight/leaf blight015.jpg,leaf_blight,leaf_blight,leaf_blight
+leaf blight/leaf blight027.jpg,leaf_blight,leaf_blight,leaf_blight
+leaf blight/leaf blight003.jpg,leaf_blight,leaf_blight,black_rot
