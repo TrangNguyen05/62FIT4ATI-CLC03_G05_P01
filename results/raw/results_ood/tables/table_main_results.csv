@@ -1,0 +1,6 @@
+﻿Mô hình,Checkpoint,Số seed,Accuracy,Macro-F1,Tham số (M),GFLOPs,GMACs,Độ trễ ms/ảnh (Tesla T4),Thời gian train (s),Epoch tốt nhất
+Simple CNN,train từ đầu,3,0.966 ± 0.011,0.883 ± 0.029,0.98,1.71,0.85,1.81,191.7,18.000 ± 8.544
+MobileNetV3-Small,mobilenetv3_small_100.lamb_in1k,3,0.978 ± 0.005,0.925 ± 0.023,1.52,0.11,0.06,5.46,139.6,14.667 ± 3.215
+ResNet-18,resnet18.tv_in1k,3,0.986 ± 0.011,0.949 ± 0.046,11.18,3.63,1.81,3.23,81.7,5.667 ± 3.215
+ConvNeXt-Tiny,convnext_tiny.fb_in1k,3,0.997 ± 0.003,0.989 ± 0.009,27.82,8.91,4.45,6.24,137.4,6.333 ± 1.528
+Histogram màu + LogReg,không có (mốc tham chiếu),1,0.922,0.791,–,–,–,–,–,–

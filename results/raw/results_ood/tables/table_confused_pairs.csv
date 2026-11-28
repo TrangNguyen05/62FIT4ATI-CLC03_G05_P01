@@ -1,0 +1,17 @@
+Mô hình,Lớp thật,Dự đoán,Số ảnh / seed (TB ± std),% của lớp thật,Số ảnh test của lớp
+ConvNeXt-Tiny,leaf_blight,black_rot,0.7 ± 0.6,2.9,23
+ConvNeXt-Tiny,esca,healthy,0.3 ± 0.6,0.3,106
+MobileNetV3-Small,leaf_blight,black_rot,3.3 ± 1.2,14.5,23
+MobileNetV3-Small,healthy,esca,1.3 ± 0.6,0.8,164
+MobileNetV3-Small,black_rot,leaf_blight,1.3 ± 0.6,10.3,13
+MobileNetV3-Small,black_rot,esca,0.3 ± 0.6,2.6,13
+MobileNetV3-Small,esca,healthy,0.3 ± 0.6,0.3,106
+ResNet-18,leaf_blight,black_rot,2.3 ± 2.3,10.1,23
+ResNet-18,black_rot,leaf_blight,1.0 ± 1.0,7.7,13
+ResNet-18,esca,healthy,1.0 ± 1.0,0.9,106
+Simple CNN,leaf_blight,black_rot,5.7 ± 1.2,24.6,23
+Simple CNN,black_rot,leaf_blight,1.7 ± 0.6,12.8,13
+Simple CNN,healthy,esca,1.0 ± 1.0,0.6,164
+Simple CNN,esca,healthy,1.0 ± 0.0,0.9,106
+Simple CNN,esca,black_rot,0.7 ± 1.2,0.6,106
+Simple CNN,black_rot,esca,0.3 ± 0.6,2.6,13

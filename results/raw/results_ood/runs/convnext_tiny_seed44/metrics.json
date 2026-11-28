@@ -1,0 +1,36 @@
+{
+  "model": "convnext_tiny",
+  "seed": 44,
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.9860601614086574,
+  "train_time_s": 132.6489975452423,
+  "epochs_run": 12,
+  "accuracy": 0.9967320261437909,
+  "macro_f1": 0.9851851851851852,
+  "per_class": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 164
+    },
+    "black_rot": {
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1": 0.9629629629629629,
+      "support": 13
+    },
+    "esca": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 106
+    },
+    "leaf_blight": {
+      "precision": 1.0,
+      "recall": 0.9565217391304348,
+      "f1": 0.9777777777777777,
+      "support": 23
+    }
+  }
+}

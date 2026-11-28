@@ -1,0 +1,17 @@
+Mô hình,Lớp,Precision,Recall,F1,F1 std,Số ảnh test
+Simple CNN,healthy,0.994,0.994,0.994,0.003,164
+Simple CNN,black_rot,0.641,0.846,0.727,0.068,13
+Simple CNN,esca,0.987,0.984,0.986,0.009,106
+Simple CNN,leaf_blight,0.912,0.754,0.825,0.04,23
+MobileNetV3-Small,healthy,0.998,0.992,0.995,0.002,164
+MobileNetV3-Small,black_rot,0.775,0.872,0.82,0.06,13
+MobileNetV3-Small,esca,0.985,0.997,0.991,0.0,106
+MobileNetV3-Small,leaf_blight,0.936,0.855,0.894,0.036,23
+ResNet-18,healthy,0.994,1.0,0.997,0.003,164
+ResNet-18,black_rot,0.846,0.923,0.882,0.108,13
+ResNet-18,esca,1.0,0.991,0.995,0.005,106
+ResNet-18,leaf_blight,0.952,0.899,0.924,0.076,23
+ConvNeXt-Tiny,healthy,0.998,1.0,0.999,0.002,164
+ConvNeXt-Tiny,black_rot,0.952,1.0,0.975,0.021,13
+ConvNeXt-Tiny,esca,1.0,0.997,0.998,0.003,106
+ConvNeXt-Tiny,leaf_blight,1.0,0.971,0.985,0.013,23

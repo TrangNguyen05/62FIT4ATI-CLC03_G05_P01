@@ -1,0 +1,17 @@
+model,cls,F1_IID,F1_OOD,ΔF1
+ConvNeXt-Tiny,black_rot,0.92,0.975,-0.055
+ConvNeXt-Tiny,esca,0.995,0.998,-0.003
+ConvNeXt-Tiny,healthy,0.997,0.999,-0.002
+ConvNeXt-Tiny,leaf_blight,0.948,0.985,-0.037
+MobileNetV3-Small,black_rot,0.818,0.82,-0.002
+MobileNetV3-Small,esca,0.987,0.991,-0.003
+MobileNetV3-Small,healthy,0.997,0.995,0.002
+MobileNetV3-Small,leaf_blight,0.897,0.894,0.004
+ResNet-18,black_rot,0.872,0.882,-0.01
+ResNet-18,esca,0.989,0.995,-0.006
+ResNet-18,healthy,0.994,0.997,-0.003
+ResNet-18,leaf_blight,0.927,0.924,0.003
+Simple CNN,black_rot,0.827,0.727,0.1
+Simple CNN,esca,0.991,0.986,0.005
+Simple CNN,healthy,0.997,0.994,0.003
+Simple CNN,leaf_blight,0.894,0.825,0.069
