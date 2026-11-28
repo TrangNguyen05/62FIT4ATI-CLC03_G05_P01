@@ -1,0 +1,5 @@
+﻿Lớp,Kích thước,Chế độ màu,Dung lượng TB (KB),Dung lượng min–max (KB)
+healthy,1080×1080,RGB,255,98–435
+Black rot,1080×1080,RGB,269,153–409
+esca,1080×1080,RGB,236,102–486
+leaf blight,1080×1080,RGB,255,120–527

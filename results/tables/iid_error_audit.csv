@@ -1,0 +1,7 @@
+﻿sample_id,true_label,pred_labels,so_seed_sai,conf_tb,co_tay_nguoi,nen_chu_dao,nhan_co_the_sai,ghi_chu
+leaf blight/leaf blight161.jpg,leaf_blight,black_rot,3,0.8916655766666667,có,"đất khô, cành",không rõ,"Lá đơn cầm tay, nhiều đốm nâu nhỏ giống Black rot"
+Black rot/black rot373.jpg,black_rot,leaf_blight,2,0.720946225,có,đất khô,không rõ,"Lá đơn cầm tay, lá nhăn có đốm nâu nhỏ giống leaf blight"
+Black rot/black rot709.jpg,black_rot,leaf_blight,2,0.6242463,có,"đất, thân cây",không rõ,"Lá đơn cầm tay, đốm nâu nhỏ và hoại tử ở mép lá"
+esca/esca030.jpg,esca,healthy,1,0.6871642,không,tán lá,không rõ,"Cận cảnh lá có đốm vàng và vết nâu nhỏ, không có vằn esca điển hình"
+healthy/healthy644.jpg,healthy,esca,1,0.6144453,không,"tán lá, thân cây",không rõ,"Tán lá xanh, cuống đỏ; mô hình có thể phản ứng với màu đỏ của cuống"
+esca/esca532.jpg,esca,healthy,1,0.51007974,không,"tán lá dày, trời",có thể,Không thấy triệu chứng esca rõ trong ảnh

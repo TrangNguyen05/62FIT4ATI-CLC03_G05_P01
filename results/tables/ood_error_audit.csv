@@ -1,0 +1,3 @@
+﻿sample_id,true_label,pred_labels,so_seed_sai,conf_tb,co_tay_nguoi,nen_chu_dao,nhan_co_the_sai,ghi_chu,kieu_chup,trieu_chung_ro,nguyen_nhan_chinh
+leaf blight/leaf blight141.jpg,leaf_blight,black_rot,2,0.8235346,có,"đất khô, cành",không rõ,,lá đơn cầm tay,đốm nâu nhỏ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+esca/esca331.jpg,esca,healthy,1,0.70128804,không,"tán lá, đất",không,,cả tán lá,vằn esca rõ,esca → healthy: triệu chứng nhỏ hoặc ảnh mờ

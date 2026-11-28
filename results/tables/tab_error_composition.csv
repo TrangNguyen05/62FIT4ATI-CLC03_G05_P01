@@ -1,0 +1,7 @@
+protocol,error type,errors,share,total errors (12 runs)
+IID,Black rot <-> leaf blight,40,0.606,66
+IID,esca <-> healthy,13,0.197,66
+IID,across capture styles,13,0.197,66
+OOD,Black rot <-> leaf blight,48,0.716,67
+OOD,esca <-> healthy,15,0.224,67
+OOD,across capture styles,4,0.06,67

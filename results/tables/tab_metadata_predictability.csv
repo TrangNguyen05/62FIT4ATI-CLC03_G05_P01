@@ -1,0 +1,5 @@
+target,classes,majority baseline,color-feature accuracy (5-fold),shuffled-label accuracy (mean of 10),shuffled max
+class (reference),4,0.533,0.941,0.512,0.522
+vineyard,28,0.046,0.046,0.037,0.048
+lighting,3,0.334,0.332,0.342,0.354
+weather,3,0.34,0.315,0.334,0.35

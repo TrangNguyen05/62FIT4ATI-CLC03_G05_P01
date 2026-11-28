@@ -1,0 +1,5 @@
+cls,mean,std,count
+Black rot,0.53,0.07,96
+esca,0.461,0.072,707
+healthy,0.448,0.067,1090
+leaf blight,0.509,0.07,151

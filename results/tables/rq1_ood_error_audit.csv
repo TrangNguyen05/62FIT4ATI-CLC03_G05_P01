@@ -1,0 +1,23 @@
+﻿sample_id,true_label,du_doan,so_lan_sai,so_mo_hinh_sai,do_tu_tin_tb,co_tay_nguoi,nen_chu_dao,kieu_chup,trieu_chung_ro,nhan_co_the_sai,nguyen_nhan_chinh
+leaf blight/leaf blight141.jpg,leaf_blight,black_rot,10,4,0.804348192,có,"đất khô, cành",lá đơn cầm tay,đốm nâu nhỏ,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight167.jpg,leaf_blight,black_rot,7,3,0.8684096400000001,có,đất khô,lá đơn cầm tay,đốm nâu nhỏ,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+Black rot/black rot377.jpg,black_rot,leaf_blight,7,3,0.7722517342857144,có,"áo người, trời",lá đơn cầm tay,"đốm nhỏ, mờ",không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+esca/esca436.jpg,esca,healthy,6,3,0.7801595383333333,không,"lá xanh, mờ nét","cận cảnh, mất nét",gần như không thấy,không rõ,esca → healthy: triệu chứng nhỏ hoặc ảnh mờ
+Black rot/black rot769.jpg,black_rot,leaf_blight,4,3,0.7068856625,có,"đất khô, cành",lá đơn cầm tay,đốm rất mờ,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight165.jpg,leaf_blight,black_rot,3,3,0.6624239599999999,có,thân cây,lá đơn cầm tay,đốm nâu nhỏ,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight109.jpg,leaf_blight,black_rot,4,2,0.663081595,có,đất khô,lá đơn cầm tay,đốm và vùng hoại tử,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight097.jpg,leaf_blight,black_rot,3,2,0.7242273833333334,có,đất khô,lá đơn cầm tay,hoại tử lớn ở mép,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight295.jpg,leaf_blight,black_rot,3,2,0.5647190266666667,không,"đất khô, cành",lá đơn cận cảnh,đốm nâu nhỏ,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+leaf blight/leaf blight155.jpg,leaf_blight,black_rot,3,2,0.5622026466666666,có,đất khô,lá đơn cầm tay,đốm nâu dày,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+healthy/healthy313.jpg,healthy,esca,2,2,0.6693582,không,tán lá,cả tán lá,có lá khô đỏ nâu trong ảnh,có thể,healthy → esca: tán lá có lá khô hoặc cuống đỏ
+leaf blight/leaf blight105.jpg,leaf_blight,black_rot,3,1,0.7044177466666667,không,đất khô,lá đơn cận cảnh,đốm và hoại tử,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+healthy/healthy1013.jpg,healthy,esca,2,1,0.751260375,không,"tán lá, trời",cả tán lá,vài mép lá khô,có thể,healthy → esca: tán lá có lá khô hoặc cuống đỏ
+healthy/healthy338.jpg,healthy,esca,2,1,0.5600292,không,tán lá,cả tán lá,có lá khô đỏ nâu,có thể,healthy → esca: tán lá có lá khô hoặc cuống đỏ
+esca/esca651.jpg,esca,black_rot,1,1,0.9750215,không,lá xanh,lá đơn cận cảnh,vài đốm nâu,không rõ,Nhầm khác kiểu chụp (cận cảnh ↔ tán lá)
+healthy/healthy644.jpg,healthy,esca,1,1,0.89781106,không,tán lá,cả tán lá,"cuống đỏ, không thấy vết bệnh",không rõ,healthy → esca: tán lá có lá khô hoặc cuống đỏ
+esca/esca161.jpg,esca,healthy,1,1,0.7660384,không,"tán lá, trời",cả tán lá,1 lá khô nhỏ góc ảnh,không rõ,esca → healthy: triệu chứng nhỏ hoặc ảnh mờ
+esca/esca331.jpg,esca,healthy,1,1,0.70128804,không,"tán lá, đất",cả tán lá,vằn esca rõ,không,esca → healthy: triệu chứng nhỏ hoặc ảnh mờ
+esca/esca663.jpg,esca,black_rot,1,1,0.6991335,không,lá xanh,lá đơn cận cảnh,vài đốm nâu,không rõ,Nhầm khác kiểu chụp (cận cảnh ↔ tán lá)
+Black rot/black rot291.jpg,black_rot,leaf_blight,1,1,0.6503841,có,cây xanh,lá đơn cầm tay,đốm nâu dày,không rõ,"Black rot ↔ leaf blight: lá đơn, đốm nâu giống nhau"
+Black rot/black rot419.jpg,black_rot,esca,1,1,0.6040215,có,"trời, tán lá",lá đơn cầm tay,"rất mờ, lá vàng sáng",không rõ,Nhầm khác kiểu chụp (cận cảnh ↔ tán lá)
+Black rot/black rot203.jpg,black_rot,esca,1,1,0.53731304,có,đất,lá đơn cầm tay,đốm nhỏ,không rõ,Nhầm khác kiểu chụp (cận cảnh ↔ tán lá)
