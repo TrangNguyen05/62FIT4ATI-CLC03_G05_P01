@@ -1,0 +1,5 @@
+model,timm_id,params,flops,latency_ms,latency_device
+simple_cnn,,980260,1705183232,1.2816402999999355,Tesla T4
+resnet18,resnet18.tv_in1k,11178564,3627126784,3.1608006600004046,Tesla T4
+mobilenetv3_small,mobilenetv3_small_100.lamb_in1k,1521956,110980992,6.566845050001575,Tesla T4
+convnext_tiny,convnext_tiny.fb_in1k,27823204,8909532672,7.21686845000022,Tesla T4

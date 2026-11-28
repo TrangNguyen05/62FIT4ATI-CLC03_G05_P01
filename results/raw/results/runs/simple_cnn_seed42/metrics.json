@@ -1,0 +1,36 @@
+{
+  "model": "simple_cnn",
+  "seed": 42,
+  "best_epoch": 23,
+  "best_val_macro_f1": 0.9455928262365252,
+  "train_time_s": 242.56712412834167,
+  "epochs_run": 33,
+  "accuracy": 0.9804560260586319,
+  "macro_f1": 0.9235894773277951,
+  "per_class": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 164
+    },
+    "black_rot": {
+      "precision": 0.9166666666666666,
+      "recall": 0.7333333333333333,
+      "f1": 0.8148148148148148,
+      "support": 15
+    },
+    "esca": {
+      "precision": 0.9814814814814815,
+      "recall": 1.0,
+      "f1": 0.9906542056074766,
+      "support": 106
+    },
+    "leaf_blight": {
+      "precision": 0.8695652173913043,
+      "recall": 0.9090909090909091,
+      "f1": 0.8888888888888888,
+      "support": 22
+    }
+  }
+}

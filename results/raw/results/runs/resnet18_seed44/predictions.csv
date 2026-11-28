@@ -1,0 +1,308 @@
+sample_id,true_label,pred_label,prob_healthy,prob_black_rot,prob_esca,prob_leaf_blight,domain_device,domain_lighting,domain_vineyard
+Black rot/black rot009.jpg,black_rot,black_rot,2.6264974e-05,0.9972651,8.953515e-06,0.0026996788,Redmi Note 10 5G,Partly cloudy,Vineyard_10
+Black rot/black rot013.jpg,black_rot,black_rot,9.628718e-06,0.9982999,6.39268e-06,0.0016840881,Redmi Note 10 5G,Natural sunlight,Vineyard_5
+Black rot/black rot163.jpg,black_rot,black_rot,0.0038332741,0.70526123,0.0009438378,0.28996164,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+Black rot/black rot233.jpg,black_rot,black_rot,6.143785e-06,0.99846774,2.2881125e-06,0.0015237661,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+Black rot/black rot311.jpg,black_rot,black_rot,0.0005597267,0.8403792,0.00035248333,0.15870853,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+Black rot/black rot373.jpg,black_rot,leaf_blight,0.0004062553,0.17754462,0.00043329623,0.82161576,Redmi Note 10 5G,Partly cloudy,Vineyard_22
+Black rot/black rot385.jpg,black_rot,black_rot,3.4543143e-06,0.9992385,1.212176e-06,0.00075693853,Redmi Note 10 5G,Overcast,Vineyard_23
+Black rot/black rot389.jpg,black_rot,black_rot,0.0028535235,0.7048442,0.0004402202,0.29186207,Redmi Note 10 5G,Overcast,Vineyard_26
+Black rot/black rot411.jpg,black_rot,black_rot,5.9131005e-05,0.996296,2.3572633e-05,0.0036213174,Redmi Note 10 5G,Overcast,Vineyard_15
+Black rot/black rot419.jpg,black_rot,black_rot,0.00011265766,0.99077797,1.9739846e-05,0.0090896,Redmi Note 10 5G,Overcast,Vineyard_9
+Black rot/black rot661.jpg,black_rot,black_rot,8.832045e-05,0.9809599,2.367371e-05,0.01892808,Redmi Note 10 5G,Overcast,Vineyard_24
+Black rot/black rot705.jpg,black_rot,leaf_blight,0.0007120923,0.24850382,0.009233787,0.7415503,Redmi Note 10 5G,Natural sunlight,Vineyard_14
+Black rot/black rot709.jpg,black_rot,leaf_blight,0.00030496746,0.1428771,0.00072179193,0.85609615,Redmi Note 10 5G,Overcast,Vineyard_12
+Black rot/black rot745.jpg,black_rot,leaf_blight,7.622779e-05,0.12458443,0.00087632454,0.87446296,Redmi Note 10 5G,Overcast,Vineyard_21
+Black rot/black rot769.jpg,black_rot,black_rot,4.6106077e-05,0.85752517,0.00059337233,0.14183535,Redmi Note 10 5G,Overcast,Vineyard_9
+esca/esca006.jpg,esca,esca,3.385277e-09,1.18614e-06,0.9999864,1.240029e-05,Redmi Note 10 5G,Overcast,Vineyard_20
+esca/esca030.jpg,esca,esca,0.096501224,5.1120693e-05,0.9033228,0.00012480805,Redmi Note 10 5G,Overcast,Vineyard_24
+esca/esca052.jpg,esca,esca,2.0003661e-07,3.52721e-05,0.999736,0.00022852144,Redmi Note 10 5G,Overcast,Vineyard_3
+esca/esca053.jpg,esca,esca,2.1531886e-08,1.3173486e-07,0.9999709,2.9009645e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_21
+esca/esca062.jpg,esca,esca,1.7567122e-19,1.0526704e-12,1.0,2.0378525e-12,Redmi Note 10 5G,Partly cloudy,Vineyard_1
+esca/esca064.jpg,esca,esca,6.864408e-11,3.8298733e-09,1.0,1.1870869e-09,Redmi Note 10 5G,Overcast,Vineyard_9
+esca/esca065.jpg,esca,esca,2.1888793e-12,7.028178e-09,1.0,1.0581838e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+esca/esca069.jpg,esca,esca,1.4393378e-09,6.5617684e-08,0.99999857,1.3515186e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_24
+esca/esca087.jpg,esca,esca,0.0041592675,6.765182e-05,0.9947296,0.0010435238,Redmi Note 10 5G,Overcast,Vineyard_26
+esca/esca094.jpg,esca,esca,0.05055645,4.86287e-05,0.94934845,4.6453948e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_28
+esca/esca132.jpg,esca,esca,3.698556e-05,9.7826014e-05,0.9998253,3.9901362e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+esca/esca138.jpg,esca,esca,1.6220396e-05,4.2978278e-05,0.9996983,0.0002425145,Redmi Note 10 5G,Overcast,Vineyard_4
+esca/esca150.jpg,esca,esca,1.0385358e-14,8.039309e-11,1.0,5.3422783e-10,Redmi Note 10 5G,Partly cloudy,Vineyard_28
+esca/esca156.jpg,esca,esca,1.0552181e-06,1.0777986e-05,0.9999844,3.759213e-06,Redmi Note 10 5G,Overcast,Vineyard_2
+esca/esca164.jpg,esca,esca,3.1233267e-08,1.3008199e-06,0.9999982,4.3683343e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_1
+esca/esca190.jpg,esca,esca,5.612556e-05,0.00012639216,0.9964043,0.0034131955,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+esca/esca198.jpg,esca,esca,7.7006075e-12,4.8336806e-09,0.99999976,1.8281524e-07,Redmi Note 10 5G,Overcast,Vineyard_27
+esca/esca209.jpg,esca,esca,6.3194805e-10,2.528916e-07,0.9999989,8.602501e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_3
+esca/esca228.jpg,esca,esca,0.00060292595,8.461973e-06,0.99938667,1.8690719e-06,Redmi Note 10 5G,Overcast,Vineyard_14
+esca/esca237.jpg,esca,esca,1.6123436e-13,1.2176793e-08,1.0,4.074897e-09,Redmi Note 10 5G,Overcast,Vineyard_7
+esca/esca241.jpg,esca,esca,1.6258053e-08,2.612257e-07,0.99999964,1.010586e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+esca/esca243.jpg,esca,esca,0.0005195496,0.021012712,0.9654498,0.01301797,Redmi Note 10 5G,Natural sunlight,Vineyard_27
+esca/esca251.jpg,esca,esca,0.00012768811,0.0001348991,0.9987149,0.0010224304,Redmi Note 10 5G,Natural sunlight,Vineyard_25
+esca/esca258.jpg,esca,esca,6.1421174e-11,4.779788e-07,0.99999905,5.1734594e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_28
+esca/esca288.jpg,esca,esca,2.3581633e-08,1.7144253e-05,0.99952507,0.00045783806,Redmi Note 10 5G,Partly cloudy,Vineyard_25
+esca/esca292.jpg,esca,esca,2.7923968e-06,1.9890663e-07,0.9999963,7.8895704e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_20
+esca/esca300.jpg,esca,esca,1.7674626e-10,3.8386406e-07,0.99999666,2.9806356e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_14
+esca/esca309.jpg,esca,esca,3.931024e-08,4.4030923e-08,0.9999999,5.44631e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+esca/esca326.jpg,esca,esca,0.00029979402,0.00048435942,0.9987357,0.00048007775,Redmi Note 10 5G,Natural sunlight,Vineyard_24
+esca/esca328.jpg,esca,esca,5.0296682e-09,1.4186069e-06,0.9996666,0.00033197273,Redmi Note 10 5G,Natural sunlight,Vineyard_5
+esca/esca333.jpg,esca,esca,1.8048078e-07,5.8860915e-06,0.99412906,0.0058648298,Redmi Note 10 5G,Partly cloudy,Vineyard_14
+esca/esca335.jpg,esca,esca,2.0510395e-11,4.714506e-09,0.99999905,1.0050384e-06,Redmi Note 10 5G,Overcast,Vineyard_8
+esca/esca339.jpg,esca,esca,2.7289077e-05,1.2549048e-06,0.9999709,5.628334e-07,Redmi Note 10 5G,Overcast,Vineyard_17
+esca/esca351.jpg,esca,esca,0.00022765907,3.9276565e-05,0.99853015,0.0012028507,Redmi Note 10 5G,Overcast,Vineyard_21
+esca/esca362.jpg,esca,esca,5.0256576e-13,8.162954e-10,1.0,4.9361115e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_14
+esca/esca367.jpg,esca,esca,6.6626336e-09,2.413817e-07,0.9999969,2.8433649e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_27
+esca/esca371.jpg,esca,esca,3.9006004e-08,8.478475e-07,0.99999905,5.1140184e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+esca/esca376.jpg,esca,esca,2.4514524e-05,2.1594928e-05,0.9998983,5.5531837e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_8
+esca/esca385.jpg,esca,esca,6.950201e-10,3.1473434e-07,0.99999964,3.654638e-08,Redmi Note 10 5G,Partly cloudy,Vineyard_1
+esca/esca388.jpg,esca,esca,1.7898629e-13,2.3620652e-09,0.9999999,6.0821165e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_18
+esca/esca391.jpg,esca,esca,3.5491796e-10,8.414695e-08,0.99999976,1.272372e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+esca/esca392.jpg,esca,esca,4.1620862e-07,8.936143e-07,0.99997556,2.3235174e-05,Redmi Note 10 5G,Overcast,Vineyard_19
+esca/esca397.jpg,esca,esca,1.2289648e-08,2.8758728e-07,0.9999995,1.732891e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_6
+esca/esca406.jpg,esca,esca,9.699282e-06,2.4318153e-05,0.99749136,0.0024745686,Redmi Note 10 5G,Partly cloudy,Vineyard_1
+esca/esca410.jpg,esca,esca,6.583616e-07,1.4873141e-06,0.99999654,1.2686221e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_28
+esca/esca431.jpg,esca,esca,4.9803343e-12,2.5223599e-09,1.0,3.7603773e-09,Redmi Note 10 5G,Partly cloudy,Vineyard_23
+esca/esca454.jpg,esca,esca,0.0031844305,0.0002699064,0.996536,9.6780595e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_7
+esca/esca463.jpg,esca,esca,1.5034718e-11,1.4785546e-07,0.99999905,7.870391e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_24
+esca/esca466.jpg,esca,esca,1.770001e-15,2.35728e-10,1.0,1.4636831e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_5
+esca/esca488.jpg,esca,esca,4.916706e-06,3.1833133e-06,0.9999666,2.525451e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_10
+esca/esca497.jpg,esca,esca,6.9981014e-11,1.2703839e-07,0.99995613,4.368734e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_17
+esca/esca498.jpg,esca,esca,3.2786551e-09,1.0283884e-06,0.9999951,3.8834073e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_18
+esca/esca501.jpg,esca,esca,3.324682e-07,1.2498548e-07,0.9999988,6.713078e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_28
+esca/esca505.jpg,esca,esca,0.001749218,0.038868416,0.9589999,0.00038249066,Redmi Note 10 5G,Partly cloudy,Vineyard_4
+esca/esca507.jpg,esca,esca,6.141496e-07,1.5875752e-05,0.99995685,2.672143e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_15
+esca/esca520.jpg,esca,esca,1.8540377e-17,7.433571e-11,1.0,4.3385387e-10,Redmi Note 10 5G,Partly cloudy,Vineyard_25
+esca/esca522.jpg,esca,esca,2.3043618e-09,2.3361702e-07,0.9999924,7.3951173e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_2
+esca/esca532.jpg,esca,esca,0.0022622193,0.000120247925,0.99066097,0.006956553,Redmi Note 10 5G,Natural sunlight,Vineyard_10
+esca/esca535.jpg,esca,esca,4.445853e-06,1.8535926e-05,0.9999589,1.8155752e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+esca/esca548.jpg,esca,esca,4.4506482e-11,9.911452e-09,1.0,1.6359364e-09,Redmi Note 10 5G,Overcast,Vineyard_3
+esca/esca549.jpg,esca,esca,7.357317e-06,4.1368115e-05,0.99995077,4.5286606e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+esca/esca554.jpg,esca,esca,0.0010770703,3.1978552e-06,0.99891937,4.1535128e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+esca/esca556.jpg,esca,esca,3.0731813e-09,2.631545e-06,0.9992955,0.0007018625,Redmi Note 10 5G,Partly cloudy,Vineyard_11
+esca/esca574.jpg,esca,esca,0.000102388105,1.1324162e-05,0.9997243,0.00016198537,Redmi Note 10 5G,Partly cloudy,Vineyard_26
+esca/esca599.jpg,esca,esca,2.1627378e-07,2.3024836e-07,0.9997873,0.00021225204,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+esca/esca614.jpg,esca,esca,1.5469219e-09,1.19071636e-07,0.9999962,3.636696e-06,Redmi Note 10 5G,Overcast,Vineyard_5
+esca/esca642.jpg,esca,esca,2.5616114e-06,6.2816184e-07,0.99999046,6.39833e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_23
+esca/esca653.jpg,esca,esca,1.1358572e-05,0.0024520482,0.9963258,0.0012107233,Redmi Note 10 5G,Overcast,Vineyard_27
+esca/esca663.jpg,esca,esca,6.955871e-05,0.000272046,0.99905545,0.00060299784,Redmi Note 10 5G,Natural sunlight,Vineyard_9
+esca/esca667.jpg,esca,esca,0.0147014335,0.00017361801,0.9848066,0.0003183621,Redmi Note 10 5G,Partly cloudy,Vineyard_24
+esca/esca674.jpg,esca,esca,1.1918799e-05,4.139591e-06,0.9999715,1.2429941e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_1
+esca/esca676.jpg,esca,esca,8.607137e-07,2.671968e-06,0.99999595,5.163792e-07,Redmi Note 10 5G,Overcast,Vineyard_14
+esca/esca695.jpg,esca,esca,3.5969498e-09,1.3437469e-06,0.99999857,9.046117e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+esca/esca714.jpg,esca,esca,0.056255337,2.9652188e-05,0.94368833,2.6730795e-05,Redmi Note 10 5G,Overcast,Vineyard_14
+esca/esca721.jpg,esca,esca,3.954134e-06,7.422991e-05,0.999861,6.0767306e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_18
+esca/esca724.jpg,esca,esca,4.7508614e-10,1.7833165e-07,0.99989367,0.000106092746,Redmi Note 10 5G,Overcast,Vineyard_6
+esca/esca732.jpg,esca,esca,2.3684128e-12,2.0872397e-09,0.9999558,4.4179797e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+esca/esca740.jpg,esca,esca,5.780516e-05,5.8674736e-06,0.99993217,4.1260755e-06,Redmi Note 10 5G,Overcast,Vineyard_9
+esca/esca741.jpg,esca,esca,5.1772774e-11,1.8426714e-07,0.99999964,1.7289857e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_25
+esca/esca744.jpg,esca,esca,1.20218e-12,5.141573e-08,0.99999964,3.158191e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_12
+esca/esca745.jpg,esca,esca,2.5916519e-11,1.1199231e-08,1.0,4.214597e-09,Redmi Note 10 5G,Partly cloudy,Vineyard_20
+esca/esca746.jpg,esca,esca,0.0014774987,3.7965212e-05,0.9981577,0.00032681978,Redmi Note 10 5G,Natural sunlight,Vineyard_26
+esca/esca747.jpg,esca,esca,1.5139142e-07,1.6089251e-06,0.99998724,1.1085894e-05,Redmi Note 10 5G,Overcast,Vineyard_13
+esca/esca755.jpg,esca,esca,5.78271e-05,2.56593e-05,0.99990344,1.3093957e-05,Redmi Note 10 5G,Overcast,Vineyard_10
+esca/esca767.jpg,esca,esca,1.933072e-06,3.1532352e-05,0.9965448,0.003421827,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+esca/esca778.jpg,esca,esca,3.662597e-10,1.3293263e-06,0.99999785,7.839443e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_5
+esca/esca787.jpg,esca,esca,1.846367e-06,8.123426e-06,0.99991786,7.218303e-05,Redmi Note 10 5G,Overcast,Vineyard_4
+esca/esca794.jpg,esca,esca,3.8109155e-07,4.9342756e-08,0.9999995,5.1626017e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+esca/esca795.jpg,esca,esca,2.5500862e-05,3.434998e-06,0.99997056,5.4250756e-07,Redmi Note 10 5G,Overcast,Vineyard_23
+esca/esca796.jpg,esca,esca,1.401937e-06,1.4792055e-05,0.99920076,0.00078307797,Redmi Note 10 5G,Overcast,Vineyard_8
+esca/esca799.jpg,esca,esca,2.0775482e-12,7.0179773e-09,0.9997645,0.00023551323,Redmi Note 10 5G,Natural sunlight,Vineyard_16
+esca/esca801.jpg,esca,esca,6.0646585e-16,2.0381625e-09,1.0,8.996003e-09,Redmi Note 10 5G,Overcast,Vineyard_5
+esca/esca803.jpg,esca,esca,3.5888874e-08,5.046633e-07,0.99997616,2.3353707e-05,Redmi Note 10 5G,Overcast,Vineyard_1
+esca/esca807.jpg,esca,esca,1.10917e-06,1.151258e-05,0.99981517,0.00017221695,Redmi Note 10 5G,Natural sunlight,Vineyard_13
+esca/esca809.jpg,esca,esca,1.7284249e-07,6.671802e-05,0.99977654,0.00015666967,Redmi Note 10 5G,Natural sunlight,Vineyard_26
+esca/esca820.jpg,esca,esca,4.778233e-09,4.1077516e-08,0.9999999,2.2854403e-08,Redmi Note 10 5G,Overcast,Vineyard_5
+esca/esca821.jpg,esca,esca,3.363737e-09,2.0527747e-07,0.9999949,4.933477e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_5
+esca/esca831.jpg,esca,esca,0.00018997003,1.5568065e-06,0.9997857,2.281525e-05,Redmi Note 10 5G,Overcast,Vineyard_22
+esca/esca843.jpg,esca,esca,6.392345e-13,1.7525611e-08,0.9999995,4.099565e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_11
+esca/esca849.jpg,esca,esca,0.0016620387,0.0015182279,0.9464992,0.050320465,Redmi Note 10 5G,Natural sunlight,Vineyard_16
+esca/esca853.jpg,esca,esca,9.25095e-09,1.7970612e-07,0.99985445,0.00014531612,Redmi Note 10 5G,Partly cloudy,Vineyard_16
+esca/esca861.jpg,esca,esca,2.1476731e-07,3.353134e-06,0.99959904,0.000397355,Redmi Note 10 5G,Natural sunlight,Vineyard_5
+esca/esca867.jpg,esca,esca,3.568001e-08,6.8030517e-06,0.9980323,0.0019609774,Redmi Note 10 5G,Overcast,Vineyard_17
+esca/esca869.jpg,esca,esca,1.2008257e-07,3.5605417e-06,0.9999896,6.7247647e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_25
+esca/esca871.jpg,esca,esca,1.1634972e-09,1.1554132e-07,0.99999905,8.8535444e-07,Redmi Note 10 5G,Overcast,Vineyard_1
+esca/esca886.jpg,esca,esca,3.8535057e-16,2.86202e-10,1.0,2.966601e-09,Redmi Note 10 5G,Partly cloudy,Vineyard_26
+healthy/healthy002.jpg,healthy,healthy,0.99993134,2.1220883e-05,1.7255954e-06,4.5727174e-05,Redmi Note 10 5G,Overcast,Vineyard_13
+healthy/healthy005.jpg,healthy,healthy,0.99999666,1.5235e-06,1.641222e-09,1.7846734e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_19
+healthy/healthy006.jpg,healthy,healthy,0.9999988,5.5188997e-07,3.4495078e-09,6.1749654e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+healthy/healthy007.jpg,healthy,healthy,0.99999726,5.882914e-07,3.606735e-07,1.7600964e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_7
+healthy/healthy011.jpg,healthy,healthy,0.9999945,1.6429689e-06,6.3733947e-09,3.784261e-06,Redmi Note 10 5G,Overcast,Vineyard_17
+healthy/healthy014.jpg,healthy,healthy,0.9999944,1.0361875e-06,6.971693e-08,4.490284e-06,Redmi Note 10 5G,Overcast,Vineyard_2
+healthy/healthy016.jpg,healthy,healthy,0.9769688,8.350027e-05,0.022871492,7.613707e-05,Redmi Note 10 5G,Overcast,Vineyard_25
+healthy/healthy024.jpg,healthy,healthy,0.9999888,6.794186e-06,3.1594254e-09,4.3543205e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_1
+healthy/healthy027.jpg,healthy,healthy,0.99987686,7.0726426e-05,6.2150136e-08,5.228859e-05,Redmi Note 10 5G,Overcast,Vineyard_5
+healthy/healthy041.jpg,healthy,healthy,0.9999267,5.0458325e-06,3.8580176e-05,2.9696672e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_13
+healthy/healthy048.jpg,healthy,healthy,0.9994777,0.00037065957,3.7682366e-07,0.00015132388,Redmi Note 10 5G,Partly cloudy,Vineyard_2
+healthy/healthy057.jpg,healthy,healthy,0.9999987,3.5492184e-07,7.105514e-08,8.2744106e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_11
+healthy/healthy062.jpg,healthy,healthy,0.9999993,2.9312656e-07,1.1406257e-09,4.4003002e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_6
+healthy/healthy068.jpg,healthy,healthy,0.99998856,2.012769e-06,4.7206157e-07,8.971556e-06,Redmi Note 10 5G,Overcast,Vineyard_11
+healthy/healthy076.jpg,healthy,healthy,0.99991906,3.70792e-05,1.5952628e-07,4.3708358e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_11
+healthy/healthy090.jpg,healthy,healthy,0.99306583,0.003918765,2.3882087e-05,0.0029914167,Redmi Note 10 5G,Natural sunlight,Vineyard_21
+healthy/healthy091.jpg,healthy,healthy,0.9999995,7.09194e-08,3.1110797e-10,3.9853734e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_2
+healthy/healthy094.jpg,healthy,healthy,0.99989176,2.4185314e-05,7.909236e-05,4.866333e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_7
+healthy/healthy1006.jpg,healthy,healthy,0.99999976,2.2620949e-08,2.3123967e-07,9.78455e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_27
+healthy/healthy1009.jpg,healthy,healthy,0.9999418,2.9087892e-05,1.183673e-05,1.7305352e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_28
+healthy/healthy1025.jpg,healthy,healthy,0.999995,8.513427e-07,9.793919e-08,4.017485e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_28
+healthy/healthy1028.jpg,healthy,healthy,0.9998653,0.00011169482,4.1242924e-06,1.8871127e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_9
+healthy/healthy103.jpg,healthy,healthy,0.9999527,4.4261787e-06,3.5369856e-05,7.542623e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_4
+healthy/healthy104.jpg,healthy,healthy,0.99999833,5.106541e-07,3.032033e-09,1.202268e-06,Redmi Note 10 5G,Overcast,Vineyard_22
+healthy/healthy1041.jpg,healthy,healthy,0.9999435,1.3046229e-05,2.6304476e-06,4.0802588e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_9
+healthy/healthy106.jpg,healthy,healthy,0.999806,3.2964246e-07,0.00019372243,6.288955e-08,Redmi Note 10 5G,Overcast,Vineyard_4
+healthy/healthy1062.jpg,healthy,healthy,0.99999976,8.735608e-08,7.148072e-11,1.2679592e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+healthy/healthy1066.jpg,healthy,healthy,0.99998987,2.8342863e-06,1.2952014e-08,7.324644e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_16
+healthy/healthy1067.jpg,healthy,healthy,0.99844676,0.00028808636,0.00024957533,0.0010156237,Redmi Note 10 5G,Natural sunlight,Vineyard_18
+healthy/healthy1072.jpg,healthy,healthy,0.999969,1.3685178e-05,2.2168537e-07,1.7072523e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+healthy/healthy1088.jpg,healthy,healthy,1.0,1.4058722e-08,4.4242604e-10,3.9705174e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+healthy/healthy109.jpg,healthy,healthy,0.99999833,1.4670016e-08,1.6310632e-06,5.2273545e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+healthy/healthy1106.jpg,healthy,healthy,0.99999845,5.6526636e-07,7.1776235e-08,8.4975574e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_10
+healthy/healthy116.jpg,healthy,healthy,0.9999809,8.261022e-06,6.064337e-06,4.765144e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_25
+healthy/healthy122.jpg,healthy,healthy,0.99999857,6.880607e-07,3.4513632e-09,7.8863235e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_16
+healthy/healthy124.jpg,healthy,healthy,0.9996182,0.00010933186,4.6272213e-05,0.00022618294,Redmi Note 10 5G,Overcast,Vineyard_23
+healthy/healthy127.jpg,healthy,healthy,0.9999927,1.903997e-06,3.0928467e-07,4.9911587e-06,Redmi Note 10 5G,Overcast,Vineyard_16
+healthy/healthy140.jpg,healthy,healthy,0.99963367,0.00013196522,1.4771385e-06,0.00023290038,Redmi Note 10 5G,Natural sunlight,Vineyard_13
+healthy/healthy145.jpg,healthy,healthy,0.99990857,2.7775868e-06,7.8338046e-05,1.02944505e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+healthy/healthy150.jpg,healthy,healthy,0.9999969,1.0044048e-06,1.1380549e-08,2.1294743e-06,Redmi Note 10 5G,Overcast,Vineyard_11
+healthy/healthy161.jpg,healthy,healthy,0.99999225,2.9583807e-06,1.455878e-06,3.3009987e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+healthy/healthy168.jpg,healthy,healthy,0.99930274,0.0003441576,7.6012715e-05,0.00027708974,Redmi Note 10 5G,Overcast,Vineyard_4
+healthy/healthy173.jpg,healthy,healthy,0.99999464,1.413451e-06,2.1181656e-06,1.863824e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_25
+healthy/healthy174.jpg,healthy,healthy,0.9930334,0.0016293527,0.0012284529,0.0041087866,Redmi Note 10 5G,Overcast,Vineyard_14
+healthy/healthy180.jpg,healthy,healthy,0.9997912,4.5743178e-05,8.92724e-05,7.384148e-05,Redmi Note 10 5G,Overcast,Vineyard_27
+healthy/healthy182.jpg,healthy,healthy,0.9998129,7.55512e-05,5.165871e-05,5.9933496e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_20
+healthy/healthy186.jpg,healthy,healthy,0.9987631,0.0007116471,1.0319052e-05,0.0005149776,Redmi Note 10 5G,Overcast,Vineyard_6
+healthy/healthy187.jpg,healthy,healthy,0.999936,1.132319e-05,4.102672e-05,1.1730331e-05,Redmi Note 10 5G,Overcast,Vineyard_27
+healthy/healthy194.jpg,healthy,healthy,0.99999976,1.2583858e-07,8.017898e-11,1.4897515e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_16
+healthy/healthy209.jpg,healthy,healthy,0.99999547,2.3007142e-06,3.6896972e-07,1.8505401e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+healthy/healthy215.jpg,healthy,healthy,0.9975992,0.00015991821,0.0008485886,0.0013922831,Redmi Note 10 5G,Overcast,Vineyard_14
+healthy/healthy220.jpg,healthy,healthy,0.99999905,3.049045e-07,6.771749e-10,5.9417266e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_23
+healthy/healthy225.jpg,healthy,healthy,0.99993503,6.6517186e-06,3.1779422e-05,2.6458723e-05,Redmi Note 10 5G,Overcast,Vineyard_24
+healthy/healthy237.jpg,healthy,healthy,1.0,2.4261138e-09,6.1742175e-13,5.127714e-09,Redmi Note 10 5G,Overcast,Vineyard_24
+healthy/healthy260.jpg,healthy,healthy,1.0,4.4066444e-09,7.5336504e-13,4.7431112e-09,Redmi Note 10 5G,Overcast,Vineyard_9
+healthy/healthy267.jpg,healthy,healthy,0.99999547,2.5959457e-06,3.8228865e-09,1.877661e-06,Redmi Note 10 5G,Overcast,Vineyard_3
+healthy/healthy282.jpg,healthy,healthy,0.9998497,4.4962264e-05,4.1587857e-05,6.379064e-05,Redmi Note 10 5G,Overcast,Vineyard_20
+healthy/healthy283.jpg,healthy,healthy,0.9999713,1.2601292e-06,2.4800074e-05,2.7256742e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_8
+healthy/healthy287.jpg,healthy,healthy,0.99871397,5.966022e-05,0.0010779297,0.0001484503,Redmi Note 10 5G,Overcast,Vineyard_26
+healthy/healthy302.jpg,healthy,healthy,0.99985373,2.0942187e-05,3.519916e-05,9.016881e-05,Redmi Note 10 5G,Overcast,Vineyard_8
+healthy/healthy310.jpg,healthy,healthy,0.9999902,2.1355613e-06,4.118169e-08,7.679773e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+healthy/healthy313.jpg,healthy,healthy,0.99098295,0.00025303895,0.0048357113,0.00392828,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+healthy/healthy316.jpg,healthy,healthy,0.9993468,0.000113616385,1.2207443e-06,0.00053837727,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy326.jpg,healthy,healthy,0.9999968,1.429161e-06,1.5592772e-07,1.6794966e-06,Redmi Note 10 5G,Overcast,Vineyard_23
+healthy/healthy328.jpg,healthy,healthy,0.9997155,4.3787477e-05,3.9683946e-05,0.0002009529,Redmi Note 10 5G,Natural sunlight,Vineyard_20
+healthy/healthy339.jpg,healthy,healthy,0.9973099,0.00042300642,0.0006697166,0.0015973835,Redmi Note 10 5G,Partly cloudy,Vineyard_12
+healthy/healthy350.jpg,healthy,healthy,0.9999993,4.1031703e-07,2.639168e-08,3.055114e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+healthy/healthy351.jpg,healthy,healthy,0.99999714,1.2308222e-06,1.0925366e-07,1.5012318e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_11
+healthy/healthy361.jpg,healthy,healthy,0.99999714,1.2600259e-06,2.796264e-09,1.5617193e-06,Redmi Note 10 5G,Overcast,Vineyard_17
+healthy/healthy369.jpg,healthy,healthy,0.9999894,5.6746417e-06,1.4984154e-08,4.9087544e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_18
+healthy/healthy376.jpg,healthy,healthy,0.9999999,4.0886555e-08,1.0351042e-11,3.3687122e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_11
+healthy/healthy391.jpg,healthy,healthy,1.0,1.2928418e-09,1.8645405e-11,4.24095e-09,Redmi Note 10 5G,Overcast,Vineyard_9
+healthy/healthy394.jpg,healthy,healthy,0.99999976,9.653405e-08,1.5610091e-09,1.7638034e-07,Redmi Note 10 5G,Overcast,Vineyard_9
+healthy/healthy402.jpg,healthy,healthy,0.99999714,5.2596477e-07,1.842008e-07,2.1015892e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_22
+healthy/healthy404.jpg,healthy,healthy,0.99999607,2.3592636e-06,2.4632147e-09,1.631738e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+healthy/healthy407.jpg,healthy,healthy,0.9999993,1.9796367e-07,4.239491e-09,4.828555e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_20
+healthy/healthy408.jpg,healthy,healthy,0.9999888,4.933409e-06,5.119102e-07,5.7794846e-06,Redmi Note 10 5G,Overcast,Vineyard_15
+healthy/healthy409.jpg,healthy,healthy,0.9999964,8.384328e-07,1.8847979e-06,8.817205e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_21
+healthy/healthy413.jpg,healthy,healthy,1.0,2.738325e-09,5.978836e-10,1.1198568e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+healthy/healthy417.jpg,healthy,healthy,0.9999857,8.729748e-06,6.042889e-08,5.43029e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_17
+healthy/healthy423.jpg,healthy,healthy,0.99999285,3.6078322e-06,1.0212387e-06,2.442553e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_23
+healthy/healthy425.jpg,healthy,healthy,0.9999999,5.1442914e-08,2.1437377e-10,1.04150295e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+healthy/healthy428.jpg,healthy,healthy,0.9999784,9.825659e-06,1.4131936e-06,1.0280315e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_25
+healthy/healthy437.jpg,healthy,healthy,0.9440012,0.011947088,0.0053455606,0.038706113,Redmi Note 10 5G,Overcast,Vineyard_15
+healthy/healthy438.jpg,healthy,healthy,0.96659696,0.00044722404,0.032773394,0.00018242231,Redmi Note 10 5G,Partly cloudy,Vineyard_15
+healthy/healthy439.jpg,healthy,healthy,0.9990675,9.9822544e-05,0.0007291767,0.00010364194,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy441.jpg,healthy,healthy,0.99999964,2.384419e-07,4.7240545e-11,1.288171e-07,Redmi Note 10 5G,Overcast,Vineyard_21
+healthy/healthy463.jpg,healthy,healthy,0.99883515,0.0003397526,0.00045982838,0.00036531666,Redmi Note 10 5G,Overcast,Vineyard_10
+healthy/healthy465.jpg,healthy,healthy,0.99980336,9.97022e-05,1.3593615e-06,9.565698e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_6
+healthy/healthy470.jpg,healthy,healthy,0.99997437,9.679459e-06,1.1772e-07,1.5852354e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_16
+healthy/healthy473.jpg,healthy,healthy,0.9999883,6.4014225e-06,7.138749e-08,5.2138776e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_24
+healthy/healthy479.jpg,healthy,healthy,0.99991477,2.4295054e-05,9.00653e-06,5.191448e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_17
+healthy/healthy492.jpg,healthy,healthy,1.0,1.026796e-08,2.4626243e-12,4.9601874e-09,Redmi Note 10 5G,Overcast,Vineyard_27
+healthy/healthy499.jpg,healthy,healthy,0.9999906,8.0232945e-07,6.4375755e-08,8.49112e-06,Redmi Note 10 5G,Overcast,Vineyard_26
+healthy/healthy505.jpg,healthy,healthy,0.99999964,1.2321154e-07,1.639453e-09,2.1942093e-07,Redmi Note 10 5G,Overcast,Vineyard_3
+healthy/healthy515.jpg,healthy,healthy,0.987237,0.0007260456,0.011185644,0.00085128634,Redmi Note 10 5G,Partly cloudy,Vineyard_26
+healthy/healthy519.jpg,healthy,healthy,0.9999281,3.7441623e-07,7.1209775e-05,3.0049404e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_15
+healthy/healthy526.jpg,healthy,healthy,0.9999629,1.39100175e-05,1.2214014e-06,2.1987773e-05,Redmi Note 10 5G,Overcast,Vineyard_13
+healthy/healthy538.jpg,healthy,healthy,0.99999917,2.0576641e-07,2.9472933e-09,6.6742297e-07,Redmi Note 10 5G,Overcast,Vineyard_27
+healthy/healthy546.jpg,healthy,healthy,0.9999988,8.014237e-07,2.7758684e-09,4.188076e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_23
+healthy/healthy554.jpg,healthy,healthy,0.9999999,8.2216204e-08,8.338183e-12,7.473901e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy558.jpg,healthy,healthy,0.9999882,6.3459282e-09,1.1792838e-05,1.3292253e-09,Redmi Note 10 5G,Overcast,Vineyard_19
+healthy/healthy561.jpg,healthy,healthy,0.99997807,9.637917e-06,1.519248e-06,1.0785033e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_22
+healthy/healthy574.jpg,healthy,healthy,0.9995161,0.00020953282,0.00011608795,0.00015824032,Redmi Note 10 5G,Natural sunlight,Vineyard_19
+healthy/healthy583.jpg,healthy,healthy,0.9855527,0.00026505953,0.014046623,0.0001355175,Redmi Note 10 5G,Natural sunlight,Vineyard_27
+healthy/healthy606.jpg,healthy,healthy,0.99999034,5.0502604e-06,2.2213344e-09,4.649244e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy607.jpg,healthy,healthy,0.9999963,1.5566651e-06,6.8479906e-09,2.0939628e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+healthy/healthy616.jpg,healthy,healthy,0.9999727,5.924175e-06,1.656434e-05,4.8331794e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+healthy/healthy618.jpg,healthy,healthy,0.9976877,0.00074964494,0.0013729435,0.00018974284,Redmi Note 10 5G,Natural sunlight,Vineyard_10
+healthy/healthy624.jpg,healthy,healthy,0.9999981,1.5957838e-08,1.9599054e-06,9.091339e-09,Redmi Note 10 5G,Partly cloudy,Vineyard_12
+healthy/healthy630.jpg,healthy,healthy,0.99985063,7.707225e-06,0.00012989173,1.1711034e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_10
+healthy/healthy631.jpg,healthy,healthy,0.99837947,0.00023337116,0.00095137017,0.00043569593,Redmi Note 10 5G,Overcast,Vineyard_9
+healthy/healthy644.jpg,healthy,healthy,0.82929564,9.245656e-05,0.17058066,3.1189735e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+healthy/healthy651.jpg,healthy,healthy,1.0,4.99283e-09,2.6877022e-13,3.355104e-09,Redmi Note 10 5G,Natural sunlight,Vineyard_17
+healthy/healthy684.jpg,healthy,healthy,0.9999932,3.0567528e-06,4.3406474e-09,3.7421125e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_27
+healthy/healthy686.jpg,healthy,healthy,0.9999989,4.1956758e-07,1.3236103e-09,6.687984e-07,Redmi Note 10 5G,Overcast,Vineyard_5
+healthy/healthy712.jpg,healthy,healthy,0.99999714,1.246462e-06,3.3753003e-09,1.5696328e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy713.jpg,healthy,healthy,0.9999999,3.4051855e-08,3.7703417e-11,4.6218442e-08,Redmi Note 10 5G,Overcast,Vineyard_5
+healthy/healthy718.jpg,healthy,healthy,0.99999976,3.9347213e-08,9.293287e-10,2.0990475e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_18
+healthy/healthy729.jpg,healthy,healthy,0.9999931,2.2608053e-06,1.7919339e-06,2.8992351e-06,Redmi Note 10 5G,Overcast,Vineyard_9
+healthy/healthy733.jpg,healthy,healthy,0.99999964,2.808707e-07,3.700166e-08,1.343799e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_20
+healthy/healthy736.jpg,healthy,healthy,0.9976497,8.483131e-05,0.002185451,7.9981575e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+healthy/healthy738.jpg,healthy,healthy,1.0,1.4885067e-08,7.314637e-12,1.6846416e-08,Redmi Note 10 5G,Partly cloudy,Vineyard_8
+healthy/healthy740.jpg,healthy,healthy,0.9999963,2.0158081e-06,4.925717e-10,1.6319905e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_7
+healthy/healthy746.jpg,healthy,healthy,0.9999858,7.4584727e-06,6.101788e-07,6.153707e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_8
+healthy/healthy748.jpg,healthy,healthy,0.99988735,1.8662056e-05,5.6877398e-05,3.7160185e-05,Redmi Note 10 5G,Overcast,Vineyard_4
+healthy/healthy764.jpg,healthy,healthy,0.9999856,2.678832e-06,6.4647884e-07,1.1162939e-05,Redmi Note 10 5G,Overcast,Vineyard_6
+healthy/healthy777.jpg,healthy,healthy,0.9999975,1.3628501e-06,1.7968332e-09,1.1449521e-06,Redmi Note 10 5G,Overcast,Vineyard_5
+healthy/healthy786.jpg,healthy,healthy,0.99998593,6.935258e-07,3.1808906e-07,1.3054437e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+healthy/healthy790.jpg,healthy,healthy,0.9999931,2.9009364e-06,7.761601e-09,4.0067557e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_26
+healthy/healthy794.jpg,healthy,healthy,0.9998945,5.443709e-05,3.2645808e-06,4.7840767e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_25
+healthy/healthy795.jpg,healthy,healthy,0.9997336,1.27590065e-05,0.00023770687,1.5800395e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_24
+healthy/healthy800.jpg,healthy,healthy,0.9999975,1.1687574e-06,5.5127774e-08,1.3094656e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_16
+healthy/healthy807.jpg,healthy,healthy,1.0,1.4588389e-09,1.2008696e-12,3.5181515e-09,Redmi Note 10 5G,Partly cloudy,Vineyard_5
+healthy/healthy808.jpg,healthy,healthy,0.9723708,7.6494514e-05,0.026261324,0.0012913418,Redmi Note 10 5G,Overcast,Vineyard_25
+healthy/healthy828.jpg,healthy,healthy,0.99997795,8.994455e-06,2.6860832e-07,1.2772669e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_27
+healthy/healthy843.jpg,healthy,healthy,0.9997199,0.000104163206,1.3889176e-06,0.00017446085,Redmi Note 10 5G,Overcast,Vineyard_15
+healthy/healthy852.jpg,healthy,healthy,0.99995637,1.9403236e-05,3.0141227e-06,2.1205939e-05,Redmi Note 10 5G,Overcast,Vineyard_12
+healthy/healthy855.jpg,healthy,healthy,0.9999999,3.298902e-08,4.237798e-08,4.3480032e-08,Redmi Note 10 5G,Partly cloudy,Vineyard_27
+healthy/healthy856.jpg,healthy,healthy,0.999997,2.1295608e-07,2.0500238e-06,7.2045685e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_9
+healthy/healthy866.jpg,healthy,healthy,0.99999774,8.401131e-07,1.546689e-08,1.4259264e-06,Redmi Note 10 5G,Partly cloudy,Vineyard_3
+healthy/healthy868.jpg,healthy,healthy,0.9999796,7.0403685e-06,1.263734e-07,1.3275785e-05,Redmi Note 10 5G,Overcast,Vineyard_28
+healthy/healthy872.jpg,healthy,healthy,0.9999944,1.3207989e-07,5.4402226e-06,1.9780314e-08,Redmi Note 10 5G,Natural sunlight,Vineyard_3
+healthy/healthy875.jpg,healthy,healthy,0.99999964,1.899678e-07,9.367442e-10,2.0717476e-07,Redmi Note 10 5G,Overcast,Vineyard_12
+healthy/healthy876.jpg,healthy,healthy,0.9970151,8.417033e-05,0.0026063963,0.00029433635,Redmi Note 10 5G,Overcast,Vineyard_4
+healthy/healthy886.jpg,healthy,healthy,0.9999726,1.36873e-05,6.053541e-07,1.3138392e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_2
+healthy/healthy909.jpg,healthy,healthy,0.9999999,2.4658487e-08,2.1595318e-08,7.718432e-08,Redmi Note 10 5G,Overcast,Vineyard_11
+healthy/healthy912.jpg,healthy,healthy,0.99289227,9.44514e-05,0.0069369604,7.636101e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+healthy/healthy930.jpg,healthy,healthy,0.9999981,5.400045e-07,5.1216495e-07,9.0685757e-07,Redmi Note 10 5G,Natural sunlight,Vineyard_12
+healthy/healthy938.jpg,healthy,healthy,0.99999976,9.5454716e-08,1.6239187e-11,1.3266143e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_13
+healthy/healthy948.jpg,healthy,healthy,0.9999975,8.8471916e-07,1.8452438e-07,1.3971783e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_14
+healthy/healthy950.jpg,healthy,healthy,0.99991584,2.4154915e-05,8.4126447e-07,5.9178106e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_10
+healthy/healthy951.jpg,healthy,healthy,1.0,1.0588991e-08,9.732867e-12,1.0058802e-08,Redmi Note 10 5G,Overcast,Vineyard_10
+healthy/healthy953.jpg,healthy,healthy,0.9999999,2.7956117e-08,7.140921e-10,7.4431156e-08,Redmi Note 10 5G,Overcast,Vineyard_13
+healthy/healthy955.jpg,healthy,healthy,0.9993389,9.3048206e-05,2.8040022e-05,0.0005400345,Redmi Note 10 5G,Overcast,Vineyard_7
+healthy/healthy961.jpg,healthy,healthy,0.9999666,1.2290833e-05,4.5203465e-06,1.6575917e-05,Redmi Note 10 5G,Partly cloudy,Vineyard_15
+healthy/healthy978.jpg,healthy,healthy,0.99998236,4.0330006e-06,2.3175191e-06,1.13628985e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_1
+healthy/healthy979.jpg,healthy,healthy,0.9999536,1.723886e-05,4.358257e-07,2.8649722e-05,Redmi Note 10 5G,Overcast,Vineyard_20
+healthy/healthy981.jpg,healthy,healthy,0.9999628,1.886451e-05,1.2066481e-07,1.8192377e-05,Redmi Note 10 5G,Natural sunlight,Vineyard_26
+healthy/healthy983.jpg,healthy,healthy,0.9999989,6.8682914e-07,7.463846e-09,3.6518324e-07,Redmi Note 10 5G,Overcast,Vineyard_6
+healthy/healthy986.jpg,healthy,healthy,0.9999981,5.15073e-07,7.3131446e-08,1.304701e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_23
+healthy/healthy988.jpg,healthy,healthy,0.9999999,2.0486906e-08,3.471039e-10,1.312311e-07,Redmi Note 10 5G,Partly cloudy,Vineyard_21
+healthy/healthy989.jpg,healthy,healthy,0.9999927,3.2004614e-06,6.41692e-08,3.958504e-06,Redmi Note 10 5G,Natural sunlight,Vineyard_4
+healthy/healthy993.jpg,healthy,healthy,0.999995,2.3622397e-06,7.9004465e-09,2.6999012e-06,Redmi Note 10 5G,Overcast,Vineyard_15
+leaf blight/leaf blight003.jpg,leaf_blight,leaf_blight,0.0048812595,0.21241759,0.00070245407,0.78199875,Redmi Note 10 5G,Overcast,Vineyard_19
+leaf blight/leaf blight015.jpg,leaf_blight,leaf_blight,5.9309063e-05,0.0009044717,0.00015942864,0.99887675,Redmi Note 10 5G,Natural sunlight,Vineyard_8
+leaf blight/leaf blight027.jpg,leaf_blight,leaf_blight,4.8641137e-05,0.00027843626,0.00034999082,0.999323,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+leaf blight/leaf blight033.jpg,leaf_blight,leaf_blight,2.4153771e-05,0.0016929159,0.0001228095,0.9981602,Redmi Note 10 5G,Overcast,Vineyard_26
+leaf blight/leaf blight035.jpg,leaf_blight,leaf_blight,1.0601997e-05,0.00015891799,0.00025706823,0.9995734,Redmi Note 10 5G,Natural sunlight,Vineyard_6
+leaf blight/leaf blight047.jpg,leaf_blight,leaf_blight,7.874016e-05,0.0014065937,0.00014425423,0.99837035,Redmi Note 10 5G,Partly cloudy,Vineyard_22
+leaf blight/leaf blight073.jpg,leaf_blight,leaf_blight,4.377669e-05,0.00018170597,0.00043770098,0.9993368,Redmi Note 10 5G,Natural sunlight,Vineyard_11
+leaf blight/leaf blight083.jpg,leaf_blight,leaf_blight,6.959022e-06,0.00032420814,0.0001774687,0.99949133,Redmi Note 10 5G,Overcast,Vineyard_16
+leaf blight/leaf blight085.jpg,leaf_blight,leaf_blight,1.0367806e-05,5.531519e-05,8.3559455e-05,0.99985075,Redmi Note 10 5G,Partly cloudy,Vineyard_17
+leaf blight/leaf blight095.jpg,leaf_blight,leaf_blight,4.1973658e-07,3.6390031e-06,3.393304e-05,0.999962,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+leaf blight/leaf blight113.jpg,leaf_blight,leaf_blight,4.090694e-08,9.1506956e-07,2.7057094e-05,0.999972,Redmi Note 10 5G,Partly cloudy,Vineyard_9
+leaf blight/leaf blight127.jpg,leaf_blight,leaf_blight,9.439773e-07,6.211571e-05,2.6249052e-05,0.9999107,Redmi Note 10 5G,Partly cloudy,Vineyard_28
+leaf blight/leaf blight143.jpg,leaf_blight,leaf_blight,0.00020334052,0.004101659,0.00063912245,0.9950559,Redmi Note 10 5G,Natural sunlight,Vineyard_21
+leaf blight/leaf blight145.jpg,leaf_blight,leaf_blight,2.326963e-05,0.0011840215,7.925451e-05,0.9987135,Redmi Note 10 5G,Partly cloudy,Vineyard_4
+leaf blight/leaf blight161.jpg,leaf_blight,leaf_blight,0.00060955476,0.36416426,0.00013814302,0.63508797,Redmi Note 10 5G,Overcast,Vineyard_25
+leaf blight/leaf blight173.jpg,leaf_blight,leaf_blight,0.0005869935,0.014568838,0.0002518242,0.98459226,Redmi Note 10 5G,Partly cloudy,Vineyard_4
+leaf blight/leaf blight203.jpg,leaf_blight,leaf_blight,4.2947778e-07,2.1327665e-05,0.00020308049,0.9997751,Redmi Note 10 5G,Natural sunlight,Vineyard_15
+leaf blight/leaf blight205.jpg,leaf_blight,leaf_blight,4.103169e-05,0.00084842055,0.0015490974,0.99756145,Redmi Note 10 5G,Natural sunlight,Vineyard_24
+leaf blight/leaf blight211.jpg,leaf_blight,leaf_blight,2.1552918e-05,0.00056819693,0.0001352723,0.999275,Redmi Note 10 5G,Overcast,Vineyard_16
+leaf blight/leaf blight227.jpg,leaf_blight,leaf_blight,6.1922756e-06,0.00022059644,8.54092e-05,0.9996878,Redmi Note 10 5G,Partly cloudy,Vineyard_23
+leaf blight/leaf blight287.jpg,leaf_blight,leaf_blight,8.2282695e-06,0.00077591615,0.20347574,0.79574007,Redmi Note 10 5G,Natural sunlight,Vineyard_22
+leaf blight/leaf blight291.jpg,leaf_blight,leaf_blight,0.00014435954,0.0038496316,0.00012592487,0.99588,Redmi Note 10 5G,Overcast,Vineyard_6

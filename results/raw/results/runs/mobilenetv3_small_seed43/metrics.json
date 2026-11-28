@@ -1,0 +1,36 @@
+{
+  "model": "mobilenetv3_small",
+  "seed": 43,
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.9606207214323328,
+  "train_time_s": 126.50738048553467,
+  "epochs_run": 18,
+  "accuracy": 0.9771986970684039,
+  "macro_f1": 0.9039135514018691,
+  "per_class": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 164
+    },
+    "black_rot": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 15
+    },
+    "esca": {
+      "precision": 0.9814814814814815,
+      "recall": 1.0,
+      "f1": 0.9906542056074766,
+      "support": 106
+    },
+    "leaf_blight": {
+      "precision": 0.8076923076923077,
+      "recall": 0.9545454545454546,
+      "f1": 0.875,
+      "support": 22
+    }
+  }
+}

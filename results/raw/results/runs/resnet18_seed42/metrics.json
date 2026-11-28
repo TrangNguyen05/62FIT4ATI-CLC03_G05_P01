@@ -1,0 +1,36 @@
+{
+  "model": "resnet18",
+  "seed": 42,
+  "best_epoch": 8,
+  "best_val_macro_f1": 1.0,
+  "train_time_s": 97.16188430786133,
+  "epochs_run": 14,
+  "accuracy": 0.9804560260586319,
+  "macro_f1": 0.95253045351976,
+  "per_class": {
+    "healthy": {
+      "precision": 0.9878787878787879,
+      "recall": 0.9939024390243902,
+      "f1": 0.9908814589665653,
+      "support": 164
+    },
+    "black_rot": {
+      "precision": 0.875,
+      "recall": 0.9333333333333333,
+      "f1": 0.9032258064516129,
+      "support": 15
+    },
+    "esca": {
+      "precision": 0.9904761904761905,
+      "recall": 0.9811320754716981,
+      "f1": 0.985781990521327,
+      "support": 106
+    },
+    "leaf_blight": {
+      "precision": 0.9523809523809523,
+      "recall": 0.9090909090909091,
+      "f1": 0.9302325581395349,
+      "support": 22
+    }
+  }
+}
